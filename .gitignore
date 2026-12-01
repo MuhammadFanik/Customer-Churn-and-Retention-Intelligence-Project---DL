@@ -1,0 +1,42 @@
+
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Dataset files
+data/*.csv
+
+# Model artifacts
+models/*
+
+# Generated reports
+reports/figures/*
+
+# IDE files
+.idea/
+
+# Environment variables
+.env
+
+# Additional exclusions and deployment exceptions (preserve original comments above)
+venv/
+.pytest_cache/
+.streamlit/secrets.toml
+*.log
+# Avoid publishing raw data and historical notebook output containing customer rows.
+data/telco_churn.xlsx
+data/processed/
+notebooks/1-eda.ipynb
+notebooks/4-dl_experiments.ipynb
+# Commit only safe, compact final inference files, not pickles or intermediate weights.
+!models/corrected/
+models/corrected/*
+!models/corrected/inference_schema.json
+!models/corrected/inference_weights.npz
+!models/corrected/final_metadata.json

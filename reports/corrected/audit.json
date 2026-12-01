@@ -1,0 +1,56 @@
+{
+  "rows": 7043,
+  "unique_customers": 7043,
+  "blank_total_charges": 11,
+  "split_sizes": [
+    4930,
+    1056,
+    1057
+  ],
+  "features": [
+    "Tenure Months",
+    "Monthly Charges",
+    "Total Charges",
+    "Gender",
+    "Senior Citizen",
+    "Partner",
+    "Dependents",
+    "Phone Service",
+    "Multiple Lines",
+    "Internet Service",
+    "Online Security",
+    "Online Backup",
+    "Device Protection",
+    "Tech Support",
+    "Streaming TV",
+    "Streaming Movies",
+    "Contract",
+    "Paperless Billing",
+    "Payment Method"
+  ],
+  "encoded_dimension": 46,
+  "excluded": [
+    "CLTV",
+    "Churn Label",
+    "Churn Reason",
+    "Churn Score",
+    "City",
+    "Count",
+    "Country",
+    "CustomerID",
+    "Lat Long",
+    "Latitude",
+    "Longitude",
+    "State",
+    "Zip Code"
+  ],
+  "backend": "torch",
+  "engine": "torch-fast",
+  "seed": 42,
+  "epochs_requested": 30,
+  "validation_prevalence": 0.2651515007019043,
+  "class_weights": {
+    "0": 0.680563224737714,
+    "1": 1.8845565749235473
+  }
+}

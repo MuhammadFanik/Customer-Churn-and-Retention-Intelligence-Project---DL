@@ -1,0 +1,162 @@
+{
+  "features": [
+    "Tenure Months",
+    "Monthly Charges",
+    "Total Charges",
+    "Gender",
+    "Senior Citizen",
+    "Partner",
+    "Dependents",
+    "Phone Service",
+    "Multiple Lines",
+    "Internet Service",
+    "Online Security",
+    "Online Backup",
+    "Device Protection",
+    "Tech Support",
+    "Streaming TV",
+    "Streaming Movies",
+    "Contract",
+    "Paperless Billing",
+    "Payment Method"
+  ],
+  "categories": {
+    "Gender": [
+      "Female",
+      "Male"
+    ],
+    "Senior Citizen": [
+      "No",
+      "Yes"
+    ],
+    "Partner": [
+      "No",
+      "Yes"
+    ],
+    "Dependents": [
+      "No",
+      "Yes"
+    ],
+    "Phone Service": [
+      "No",
+      "Yes"
+    ],
+    "Multiple Lines": [
+      "No",
+      "No phone service",
+      "Yes"
+    ],
+    "Internet Service": [
+      "DSL",
+      "Fiber optic",
+      "No"
+    ],
+    "Online Security": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "Online Backup": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "Device Protection": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "Tech Support": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "Streaming TV": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "Streaming Movies": [
+      "No",
+      "No internet service",
+      "Yes"
+    ],
+    "Contract": [
+      "Month-to-month",
+      "One year",
+      "Two year"
+    ],
+    "Paperless Billing": [
+      "No",
+      "Yes"
+    ],
+    "Payment Method": [
+      "Bank transfer (automatic)",
+      "Credit card (automatic)",
+      "Electronic check",
+      "Mailed check"
+    ]
+  },
+  "numeric": [
+    "Tenure Months",
+    "Monthly Charges",
+    "Total Charges"
+  ],
+  "example": {
+    "Tenure Months": 12,
+    "Monthly Charges": 70.0,
+    "Total Charges": 840.0,
+    "Gender": "Male",
+    "Senior Citizen": "No",
+    "Partner": "No",
+    "Dependents": "No",
+    "Phone Service": "Yes",
+    "Multiple Lines": "No",
+    "Internet Service": "Fiber optic",
+    "Online Security": "No",
+    "Online Backup": "No",
+    "Device Protection": "No",
+    "Tech Support": "No",
+    "Streaming TV": "Yes",
+    "Streaming Movies": "No",
+    "Contract": "Month-to-month",
+    "Paperless Billing": "Yes",
+    "Payment Method": "Electronic check"
+  },
+  "mean": [
+    32.47119675456389,
+    64.95008113590264,
+    2301.797565922921
+  ],
+  "scale": [
+    24.643850205047777,
+    30.240606272723696,
+    2292.3339219215973
+  ],
+  "activations": [
+    "relu",
+    "relu",
+    "sigmoid"
+  ],
+  "reference": {
+    "Tenure Months": 29.0,
+    "Monthly Charges": 70.57499999999999,
+    "Total Charges": 1387.4,
+    "Gender": "Male",
+    "Senior Citizen": "No",
+    "Partner": "No",
+    "Dependents": "No",
+    "Phone Service": "Yes",
+    "Multiple Lines": "No",
+    "Internet Service": "Fiber optic",
+    "Online Security": "No",
+    "Online Backup": "No",
+    "Device Protection": "No",
+    "Tech Support": "No",
+    "Streaming TV": "Yes",
+    "Streaming Movies": "No",
+    "Contract": "Month-to-month",
+    "Paperless Billing": "Yes",
+    "Payment Method": "Electronic check"
+  }
+}

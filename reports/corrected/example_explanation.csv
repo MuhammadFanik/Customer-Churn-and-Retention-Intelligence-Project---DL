@@ -1,0 +1,20 @@
+Feature,Actual,Reference,Probability_Difference
+Tenure Months,12,29.0,0.11936339735984802
+Total Charges,840.0,1387.4,0.02795243263244629
+Monthly Charges,70.0,70.57499999999999,-0.0017409324645996094
+Gender,Male,Male,0.0
+Senior Citizen,No,No,0.0
+Partner,No,No,0.0
+Dependents,No,No,0.0
+Phone Service,Yes,Yes,0.0
+Multiple Lines,No,No,0.0
+Internet Service,Fiber optic,Fiber optic,0.0
+Online Security,No,No,0.0
+Online Backup,No,No,0.0
+Device Protection,No,No,0.0
+Tech Support,No,No,0.0
+Streaming TV,Yes,Yes,0.0
+Streaming Movies,No,No,0.0
+Contract,Month-to-month,Month-to-month,0.0
+Paperless Billing,Yes,Yes,0.0
+Payment Method,Electronic check,Electronic check,0.0

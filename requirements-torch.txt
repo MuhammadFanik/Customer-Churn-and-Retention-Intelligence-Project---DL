@@ -1,0 +1,13 @@
+-r requirements.txt
+# Alternative CPU training backend (used to generate the delivered corrected results).
+keras==3.13.2
+torch==2.10.0
+scikit-learn==1.8.0
+joblib>=1.4,<2
+openpyxl>=3.1,<4
+matplotlib>=3.9,<4
+seaborn>=0.13,<1
+jupyter>=1,<2
+ipykernel>=6,<8
+pytest>=8,<10
+httpx>=0.27,<1

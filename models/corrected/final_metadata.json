@@ -1,0 +1,13 @@
+{
+  "model": "ANN_12_Combined",
+  "scaling": true,
+  "threshold": 0.37,
+  "threshold_rule": "maximum validation F1 on 0.01 grid",
+  "validation_ap": 0.6397527782525083,
+  "alternative_cost_threshold": 0.08,
+  "alternative_recall_threshold": 0.25,
+  "backend": "torch",
+  "engine": "torch-fast",
+  "seed": 42,
+  "input_dim": 46
+}
